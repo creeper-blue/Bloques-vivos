@@ -43,7 +43,7 @@ public class BichitoRenderer extends EntityRenderer<BichitoEntity, BichitoRender
 			ps.translate((float) Math.sin(s.time * 0.6 + i) * 0.015f, 0, 0);
 			final float[] g = SEG[i];
 			final int light = s.lightCoords;
-			nc.submitCustomGeometry(ps, RenderTypes.entityCutoutNoCull(TEX), (pose, b) -> box(pose, b, -g[2], 0, g[0], g[2], g[3] * 2, g[1], light));
+			nc.submitCustomGeometry(ps, RenderTypes.entityCutoutNoCull(TEX, true), (pose, b) -> box(pose, b, -g[2], 0, g[0], g[2], g[3] * 2, g[1], light));
 			ps.popPose();
 		}
 		ps.popPose();
