@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "vv",
+	"version": "${version}",
+	"name": "Vehiculos y Bloques Vivos",
+	"description": "Bloques Vivos para Java + Combi Nissan Urvan, Tesla Cybertruck, Combi VW y Vocho con puertas y luces.",
+	"authors": ["Claude"],
+	"license": "CC0-1.0",
+	"icon": "assets/vv/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["mx.vv.VV"],
+		"client": ["mx.vv.VVClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
